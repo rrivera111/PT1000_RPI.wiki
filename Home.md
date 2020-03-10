@@ -3,7 +3,12 @@
 ## Hardware 
 
 
-# Libraries 
- 
+- RPI v 3 
+- MAX from Adafruit 
 
-# Connection 
+
+
+## Libraries 
+-  MAX from Adafruit 
+
+## Connection 
