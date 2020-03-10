@@ -16,6 +16,10 @@ https://www.adafruit.com/product/3648
 ## Code 
 ### Python code 
 
+Pt 1000 
+
+
+
 ### Openhab 
 
 ### Additional Flask server in order to see the sensor values 
