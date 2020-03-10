@@ -5,7 +5,7 @@
 
 - RPI v 3 
 - MAX from Adafruit 
-
+https://www.adafruit.com/product/3648
 
 
 ## Libraries 
